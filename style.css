@@ -1,0 +1,79 @@
+html,body{
+    margin:0;
+    height: 100%;
+    overflow: hidden; /* Prevent scrolling */
+
+
+}
+
+form {
+    
+    padding: 20px;
+    width: 350px;
+    margin: 90px auto;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    border: 2px solid rgb(186, 185, 185);
+    
+
+}
+
+#result{
+    position: relative;
+    bottom: 60px;
+    text-align: center;
+    color: rgb(21, 1, 21);
+    font-size: 30px;
+    
+}
+
+input,button{
+
+   display: block;
+    margin: 0 auto;
+    border-radius: 15px;
+    padding: 8px 30px;
+     
+}
+
+body{
+
+    
+    background-image:url(Love3.png) ;
+    background-repeat:no-repeat;
+    background-position: center; /* Keeps image centered */
+    background-size:cover;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: Large;
+    font-display: block;
+
+}
+
+h1{
+    color:rgb(252, 248, 255);
+    margin-top: 10px;
+    font-size: 50px;
+
+}
+
+button{
+    background-color: #b64565;
+    color:ghostwhite;
+    transition: 0.3s;
+
+
+}
+
+button:hover{
+    background-color: #d400ff3c;
+    color:black;
+    transform: scale(1.1);
+
+
+}
+
+input{
+    background-color: transparent;
+}
+
